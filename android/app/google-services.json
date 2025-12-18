@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "937463227394",
+    "project_id": "sigizi-fd317",
+    "storage_bucket": "sigizi-fd317.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:937463227394:android:0c300518b60c01b9bcf31b",
+        "android_client_info": {
+          "package_name": "com.example.sigizi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9jMG2ZCE7l3N3ohA05GHh-L2UX5-7KcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
